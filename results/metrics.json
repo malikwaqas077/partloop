@@ -1,0 +1,70 @@
+{
+  "data": {
+    "estimate_lines": 36410,
+    "estimates": 22047,
+    "salvage_parts": 22944,
+    "months": 18,
+    "synthetic": true
+  },
+  "funnel": {
+    "All estimate lines": 36410,
+    "Eligible (policy + warranty)": 30384,
+    "Green part in stock nearby": 18798,
+    "Repairer accepted": 8405,
+    "Passed checks on arrival": 7719
+  },
+  "green_use_rate": 0.212,
+  "realised": {
+    "green_parts": 7719,
+    "gbp": 1576156,
+    "tco2e": 290.2
+  },
+  "availability_model": {
+    "n_train": 20447,
+    "n_test": 9937,
+    "base_rate": 0.617,
+    "auc": 0.7766,
+    "auc_baseline": 0.6645,
+    "brier": 0.1856,
+    "brier_baseline": 0.2178,
+    "top_decile_hit": 0.9436,
+    "bottom_decile_hit": 0.138
+  },
+  "acceptance_model": {
+    "n_offers": 18798,
+    "acceptance_rate": 0.4471,
+    "auc": 0.6597
+  },
+  "top_missed_parts": [
+    {
+      "part": "Front bumper",
+      "missed_lines": 3070,
+      "missed_gbp": 633857,
+      "missed_tco2e": 62.3
+    },
+    {
+      "part": "Tailgate",
+      "missed_lines": 1655,
+      "missed_gbp": 627991,
+      "missed_tco2e": 75.6
+    },
+    {
+      "part": "Rear bumper",
+      "missed_lines": 3202,
+      "missed_gbp": 583987,
+      "missed_tco2e": 59.5
+    },
+    {
+      "part": "Front door shell",
+      "missed_lines": 1304,
+      "missed_gbp": 539542,
+      "missed_tco2e": 78.0
+    },
+    {
+      "part": "Headlamp",
+      "missed_lines": 1490,
+      "missed_gbp": 467066,
+      "missed_tco2e": 42.4
+    }
+  ]
+}
